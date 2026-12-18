@@ -1,23 +1,31 @@
-<p align="center"><img src="https://raw.githubusercontent.com/SHMAX-Project/SHMAX/main/frontend/public/shmax-icon-256.png" width="88" height="88" alt="Талисман SHMAX"></p>
+# [SHMAX](https://github.com/SHMAX-Project/SHMAX)
 
-<h1 align="center">MAX — на сервере. Telegram — на телефоне.</h1>
-<p align="center">Не хотите устанавливать MAX на личный телефон?<br>Подключите аккаунт к SHMAX на сервере или VPS.<br>Получайте сообщения и отвечайте из тем Telegram.</p>
-<p align="center"><a href="https://github.com/SHMAX-Project/SHMAX">Открыть проект</a> · <a href="https://github.com/SHMAX-Project/SHMAX#быстрый-старт">Установить</a> · <a href="https://github.com/SHMAX-Project/SHMAX/blob/main/README.en.md">English</a></p>
+Клиент спрашивает в MAX, готов ли заказ. В Telegram вы видите сообщение в теме этого клиента. Отвечаете там же, и клиент получает ответ в MAX. Ему не нужно переходить в Telegram, а сотрудникам можно обойтись без MAX на личных телефонах.
 
-![Сценарий: сообщение из MAX → тема Telegram → ответ в MAX. Вымышленные сообщения.](https://raw.githubusercontent.com/SHMAX-Project/SHMAX/main/docs/assets/message-flow.ru.svg)
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/SHMAX-Project/SHMAX/main/docs/assets/conversation-mobile.ru.svg">
+  <img src="https://raw.githubusercontent.com/SHMAX-Project/SHMAX/main/docs/assets/conversation.ru.svg" width="100%" alt="Клиент спрашивает в MAX о заказе. Анна отвечает в теме Telegram. Клиент видит ответ в MAX. Вымышленный пример.">
+</picture>
 
-### Один человек, команда или несколько групп
+SHMAX работает на вашем сервере с Debian 13 amd64. К одному аккаунту MAX можно подключить несколько закрытых групп Telegram. Если отделы не должны видеть переписку друг друга, создайте для них разные группы. В SHMAX вы выбираете, кто может отвечать в MAX. Кто читает историю, зависит от состава группы и настроек Telegram.
 
-- **Для себя:** выбранные чаты MAX в Telegram, без постоянно установленного MAX на основном телефоне.
-- **Для команды:** подключение MAX на сервере компании или VPS; сотрудникам не нужно устанавливать MAX на личные телефоны. Отдельные группы и права отправки.
-- **Для администратора:** обзор новых обращений и подтверждённых ответов в доверенной группе.
+Для первого входа владельцу нужен доступ к номеру MAX. Иногда для настройки двухфакторной защиты понадобится официальное приложение. В администраторский обзор могут попасть личные чаты. Сообщения проходят через оба сервиса.
 
-Веб-панель для настройки, журнал событий, резервные копии и подписанные обновления. Один аккаунт MAX на экземпляр; группы Telegram могут быть разными. Данные SHMAX хранятся на вашем сервере; сообщения также проходят через MAX и Telegram.
+[Первый разговор](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/quick-start.md) · [Установка](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/installation.md) · [Группы и права](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/multi-group.md) · [Интерфейс](https://github.com/SHMAX-Project/SHMAX#интерфейс)
 
-[Посмотреть интерфейс](https://github.com/SHMAX-Project/SHMAX#интерфейс) · [Сценарии по шагам](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/use-cases.md) · [Документация](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/README.md) · [Стабильный выпуск](https://github.com/SHMAX-Project/SHMAX/releases/latest)
+## English
 
-Для первоначального входа владельцу нужны аккаунт, доступ к номеру и проверки MAX; иногда официальный клиент требуется для настройки 2FA. [Как работает сценарий и его ограничения](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/max-without-phone.md).
+A customer asks in MAX whether their order is ready. Your team sees the question in a Telegram topic. Reply there and the customer gets the answer in the same MAX chat.
 
-Self-hosted MAX ↔ Telegram bridge. Reply from Telegram topics, route chats to multiple groups and manage send permissions. [Read in English →](https://github.com/SHMAX-Project/SHMAX/blob/main/README.en.md)
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/SHMAX-Project/SHMAX/main/docs/assets/conversation-mobile.en.svg">
+  <img src="https://raw.githubusercontent.com/SHMAX-Project/SHMAX/main/docs/assets/conversation.en.svg" width="100%" alt="An example exchange between a customer in MAX and Anna in a Telegram topic.">
+</picture>
 
-Независимый проект, не связанный с компаниями MAX и Telegram. [AGPL-3.0-or-later](https://github.com/SHMAX-Project/SHMAX/blob/main/LICENSE).
+Run SHMAX on your own Debian 13 amd64 server. Connect one MAX account to one or more private Telegram groups. Use separate groups when teams need different access to conversations. SHMAX controls who can reply to MAX. Telegram controls who can read the group’s history.
+
+The owner needs access to the MAX phone number and may need the official app to set up two-factor authentication. The administrator overview can include personal chats. Messages pass through both services.
+
+[See SHMAX](https://github.com/SHMAX-Project/SHMAX/blob/main/README.en.md) · [Set up a chat](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/quick-start.md) · [Group permissions](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/multi-group.md) · [Latest release](https://github.com/SHMAX-Project/SHMAX/releases/latest)
+
+SHMAX не связан с компаниями MAX и Telegram. SHMAX is independent of MAX and Telegram. [AGPL-3.0-or-later](https://github.com/SHMAX-Project/SHMAX/blob/main/LICENSE).
