@@ -11,7 +11,9 @@ SHMAX работает на вашем сервере с Debian 13 amd64. К о�
 
 Для первого входа владельцу нужен доступ к номеру MAX. Иногда для настройки двухфакторной защиты понадобится официальное приложение. В администраторский обзор могут попасть личные чаты. Сообщения проходят через оба сервиса.
 
-[Первый разговор](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/quick-start.md) · [Установка](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/installation.md) · [Группы и права](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/multi-group.md) · [Интерфейс](https://github.com/SHMAX-Project/SHMAX#интерфейс)
+[v0.2.2](https://github.com/SHMAX-Project/SHMAX/releases/tag/v0.2.2) · [Первый разговор](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/quick-start.md) · [Установка](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/installation.md) · [Группы и права](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/multi-group.md) · [Интерфейс](https://github.com/SHMAX-Project/SHMAX#интерфейс)
+
+При обновлении с 0.2.1 сделайте [резервную копию](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/backups.md), затем выполните `sudo shmax update` на сервере. Обновите открытую вкладку и [проверьте доставку](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/ru/updates.md) в обе стороны.
 
 ## English
 
@@ -26,6 +28,8 @@ Run SHMAX on your own Debian 13 amd64 server. Connect one MAX account to one or 
 
 The owner needs access to the MAX phone number and may need the official app to set up two-factor authentication. The administrator overview can include personal chats. Messages pass through both services.
 
-[See SHMAX](https://github.com/SHMAX-Project/SHMAX/blob/main/README.en.md) · [Set up a chat](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/quick-start.md) · [Group permissions](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/multi-group.md) · [Latest release](https://github.com/SHMAX-Project/SHMAX/releases/latest)
+[v0.2.2](https://github.com/SHMAX-Project/SHMAX/releases/tag/v0.2.2) · [See SHMAX](https://github.com/SHMAX-Project/SHMAX/blob/main/README.en.md) · [Set up a chat](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/quick-start.md) · [Group permissions](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/multi-group.md)
 
 SHMAX не связан с компаниями MAX и Telegram. SHMAX is independent of MAX and Telegram. [AGPL-3.0-or-later](https://github.com/SHMAX-Project/SHMAX/blob/main/LICENSE).
+
+To upgrade from 0.2.1, [back up SHMAX](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/backups.md) and run `sudo shmax update` on the server. Reload the dashboard and [check delivery](https://github.com/SHMAX-Project/SHMAX/blob/main/docs/en/updates.md) in both directions.
